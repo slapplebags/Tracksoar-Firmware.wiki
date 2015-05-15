@@ -26,3 +26,6 @@ Orient the board with the AVR / GPS chip on the top (radio transmitter on the bo
 Programming:
 Once these are connected flash the arduino bootloader. Once the bootloader is installed open the firmware from this github and edit it to suit your setup (ie replace callsign / comment with your own). Once this is set program the board and check the serial output on the FTDI, you will see what looks like garbage, this is a good sign and normal. 
 
+Flight preparation:
+Once the firmware is uploaded there is a brief boot up procedure. 
+You will need to short the jumpers near the ublox gps receiver. with the antenna in the upper right of the board,the bottom right 4 pins are the jumpers in question. the left 2 are the TX headers, and the right hand set the RX headers. To boot the board the RX pins must be shorted until the PTT LED comes on. Once that LED lights up you are ready to fly.
