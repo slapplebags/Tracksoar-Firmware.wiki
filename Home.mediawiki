@@ -28,4 +28,4 @@ Once these are connected flash the arduino bootloader. Once the bootloader is in
 
 Flight preparation:
 Once the firmware is uploaded there is a brief boot up procedure. 
-You will need to short the jumpers near the ublox gps receiver. with the antenna in the upper right of the board,the bottom right 4 pins are the jumpers in question. the left 2 are the TX headers, and the right hand set the RX headers. To boot the board the RX pins must be shorted until the PTT LED comes on. Once that LED lights up you are ready to fly.
+You will need to short the jumpers near the ublox gps receiver. with the GPS antenna in the upper right of the board,the bottom right 4 pins are the jumpers in question. the left 2 are the TX headers, and the right hand set the RX headers. To boot the board the RX pins must be shorted until the PTT LED comes on. Once that LED lights up you are ready to fly.
