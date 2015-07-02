@@ -31,7 +31,7 @@ Orient the board with the AVR / GPS chip on the top (radio transmitter on the bo
 * Pin 10 -> AVR ISP SCK
 
 Programming:
-Once these are connected flash the arduino bootloader. Once the bootloader is installed open the firmware from this github and edit it to suit your setup (ie replace callsign / comment with your own). Once this is set program the board and check the serial output on the FTDI, you will see what looks like garbage, this is a good sign and normal. 
+Once these are connected flash the arduino bootloader. Once the bootloader is installed open the firmware from this github and edit it to suit your setup (ie replace callsign / comment with your own). Select Arduino pro / pro mini, ATmega328 (5v, 16mhz) as the board in the Arduino IDE. Once this is set program the board and check the serial output on the FTDI, you will see what looks like garbage, this is a good sign and normal. 
 
 Add an Antenna:
 The tracksoar comes with a 2 meter wire antenna. This is a simple wire antenna with 2 19" wire leads forming a dipole. The Tracksoar board has a footprint for an SMA connector if you prefer another type of antenna. You can purchase an SMA connector like http://www.digikey.com/product-detail/en/CONSMA003.062/CONSMA003.062-ND/1577208 
