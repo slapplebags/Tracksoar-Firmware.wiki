@@ -1,4 +1,3 @@
-Welcome to the habner-g12 wiki!
 Here is the basic setup required to work with the current version of the board:
 everything except the ltc3426 boost converter can be found in this [cart](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=39350b4846):
 and the ltc3426 from [here](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=172814311&uq=635679364954122391):
