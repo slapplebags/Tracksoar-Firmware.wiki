@@ -1,4 +1,3 @@
-***
 Welcome to the habner-g12 wiki!
 Here is the basic setup required to work with the current version of the board:
 everything except the ltc3426 boost converter can be found in this cart:
